@@ -2,7 +2,7 @@
 <h3 align="center">Backend &amp; Blockchain Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=853BDC&center=true&vCenter=true&width=600&lines=EVM+%C2%B7+Bitcoin+%C2%B7+Tron+%C2%B7+DEX+infrastructure;Real-time+data+pipelines;TypeScript+%C2%B7+Go+%C2%B7+Python+%C2%B7+Solidity;Growing+into+applied+AI+engineering" alt="EVM, Bitcoin, Tron, DEX infrastructure, real-time data pipelines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=853BDC&center=true&vCenter=true&width=600&lines=EVM+%C2%B7+Bitcoin+%C2%B7+Tron+%C2%B7+DEX+infrastructure;Real-time+data+pipelines;TypeScript+%C2%B7+Go+%C2%B7+Python+%C2%B7+Solidity" alt="EVM, Bitcoin, Tron, DEX infrastructure, real-time data pipelines" />
 </p>
 
 ---
@@ -16,7 +16,6 @@ Backend developer with **5+ years of experience**. I build scalable backend syst
 - 🧱 REST microservices, BIP44 wallet infrastructure, archive nodes
 - 📜 ERC-20/721/1155 contracts, staking and farming
 - 🔌 MCP servers and LLM assistants on the Claude API
-- 🤖 Growing into applied AI / LLM engineering
 
 ---
 
